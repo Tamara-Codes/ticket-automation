@@ -1,0 +1,24 @@
+# Web Framework
+flask==3.0.0
+gunicorn==21.2.0
+
+# API Clients
+anthropic>=0.40.0
+PyGithub==2.1.1
+jira>=3.6.0
+slack-sdk==3.26.1
+
+# HTTP & Utilities
+requests==2.31.0
+python-dotenv==1.0.0
+pyyaml==6.0.1
+
+# Data Validation
+pydantic>=2.10.0
+
+# Utilities
+python-slugify==8.0.1
+
+# Testing
+pytest==7.4.3
+pytest-mock==3.12.0

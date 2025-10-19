@@ -1,0 +1,36 @@
+# Multi-Repository Configuration
+# Add your repositories here with their corresponding settings
+
+repos:
+  # Mosaic Repository (using Studenac Jira project for testing)
+  mosaic:
+    github_owner: Tamara-Codes
+    github_repo: mosaic
+    jira_project: STU
+    default_branch: main
+    labels:
+      bug: ["bug", "needs-triage"]
+      feature: ["enhancement"]
+    notify_channel: "#tickets"  
+
+# Global Settings
+global:
+  # Default settings that apply to all repos (can be overridden per repo)
+  default_assignee: null
+  auto_create_branch: true
+  link_jira_to_github: true
+  slack_notification: true
+
+  # Priority mapping
+  priority_map:
+    critical: "Critical"
+    high: "High"
+    medium: "Medium"
+    low: "Low"
+
+  # Issue type mapping (for Jira)
+  issue_types:
+    bug: "Bug"
+    feature: "Story"
+    blocker: "Bug"
+    task: "Task"
